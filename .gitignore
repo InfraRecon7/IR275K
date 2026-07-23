@@ -1,0 +1,14 @@
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.pdf
+*.png
+.DS_Store
+__pycache__/
+IR60K_translation_reader/
