@@ -138,15 +138,18 @@ IR275K is curated from public infrared data sources. Users should also follow th
 If you use IR275K, please cite the dataset paper.
 
 ```bibtex
-@article{deng2026ir275k,
+@misc{deng2026ir275k,
   title={IR275K: A Benchmark for Infrared Multi-Frame Super-Resolution Toward Efficient Remote Sensing},
   author={Deng, Jie and Wang, Heyang and Wang, Changxin and Shen, Junkai and Chen, Hongyi and He, Zhiping and Qi, Hongxing and Zhang, Xudong and Wang, Jianyu},
-  journal={},
-  year={2026}
+  year={2026},
+  eprint={2607.22380},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2607.22380}
 }
 ```
 
-Please update the citation after the paper is formally published.
+Please update the citation after the journal version is formally published.
 
 ## Source Dataset Citations
 
@@ -187,4 +190,4 @@ For questions about IR275K, please contact:
 - Add checksums for released archives.
 - Add a formal repository record with a persistent identifier.
 - Add reference model configuration files.
-- Update the BibTeX entry after paper acceptance or publication.
+- Update the BibTeX entry after journal publication.
