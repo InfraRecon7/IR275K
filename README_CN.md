@@ -138,15 +138,18 @@ IR275K 从公开红外数据源整理构建。使用者也应遵守原始数据�
 如果你使用 IR275K，请引用数据集论文。
 
 ```bibtex
-@article{deng2026ir275k,
+@misc{deng2026ir275k,
   title={IR275K: A Benchmark for Infrared Multi-Frame Super-Resolution Toward Efficient Remote Sensing},
   author={Deng, Jie and Wang, Heyang and Wang, Changxin and Shen, Junkai and Chen, Hongyi and He, Zhiping and Qi, Hongxing and Zhang, Xudong and Wang, Jianyu},
-  journal={},
-  year={2026}
+  year={2026},
+  eprint={2607.22380},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2607.22380}
 }
 ```
 
-论文正式发表后，请更新引用信息。
+期刊版本正式发表后，请更新引用信息。
 
 ## 原始数据源引用
 
@@ -187,4 +190,4 @@ IR275K 中的图像数据整理自公开第三方红外数据集，仍需遵守�
 - 添加发布压缩包的校验和。
 - 添加带有持久标识符的正式数据仓库记录。
 - 添加参考模型配置文件。
-- 论文接收或发表后更新 BibTeX 引用。
+- 期刊版本正式发表后更新 BibTeX 引用。
