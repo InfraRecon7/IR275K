@@ -130,7 +130,7 @@ python scripts/evaluate.py \
 IR275K is curated from public infrared data sources. Users should also follow the terms of the original data providers.
 
 - AnyTSR++: Prompt-Oriented Any-Scale Thermal Super-Resolution for Unmanned Aerial Vehicle.
-- Infrared video satellite aerial moving target detection dataset, Science Data Bank, CSTR: 31253.11.sciencedb.j00240.00077.
+- SatVideoIRSDT: [dataset paper](https://doi.org/10.11834/jig.250536), Journal of Image and Graphics, 31(9):3321–3335, 2026; [dataset record](https://doi.org/10.57760/sciencedb.j00240.00077), V2, Science Data Bank, 2025.
 - A dataset of semi-synthetic detection for small infrared moving targets under complex backgrounds, Science Data Bank, CSTR: 31253.11.sciencedb.j00001.00231.
 
 ## Citation
@@ -165,8 +165,31 @@ Please update the citation after the journal version is formally published.
 }
 ```
 
-```text
-Li Ruojing, Zeng Yaoyuan, Sheng Weidong, et al. Infrared video satellite aerial moving target detection dataset[DS/OL]. V2. Science Data Bank, 2025. https://cstr.cn/31253.11.sciencedb.j00240.00077. CSTR:31253.11.sciencedb.j00240.00077.
+For the SatVideoIRSDT-derived portion of IR275K, please cite both the dataset paper and the data record:
+
+```bibtex
+@article{li2026satvideodataset,
+  title={Infrared video satellite aerial moving target detection dataset and its evaluation},
+  author={Li, Ruojing and Li, Zhaoxu and Chen, Nuo and Guo, Gaowei and Dou, Zechao and Long, Zhengxing and Luo, Yihang and Zeng, Yaoyuan and Sheng, Weidong and Li, Boyang and others},
+  journal={Journal of Image and Graphics},
+  volume={31},
+  number={9},
+  pages={3321--3335},
+  year={2026},
+  doi={10.11834/jig.250536}
+}
+```
+
+```bibtex
+@misc{li2025dataset,
+  title={Infrared video satellite aerial moving target detection dataset},
+  author={Li, Ruojing and Zeng, Yaoyuan and Sheng, Weidong and Li, Boyang and Li, Zhaoxu and Chen, Nuo and Guo, Gaowei and Dou, Zechao and Long, Zhengxing and Luo, Yihang and others},
+  year={2025},
+  publisher={Science Data Bank},
+  version={2},
+  doi={10.57760/sciencedb.j00240.00077},
+  url={https://doi.org/10.57760/sciencedb.j00240.00077}
+}
 ```
 
 ```text
